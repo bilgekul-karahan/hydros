@@ -97,4 +97,5 @@ Hydros is developed as an open-source project. Contributions, discussions, techn
 
 ## License
 
-To be determined.
+Hydros is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
